@@ -1,5 +1,6 @@
 Below is a list of URLs of (possibly) related pages.
 
+* [ Mozilla Foundation lays off 30% of its employees, ends advocacy for open web, privacy, and more](https://www.osnews.com/story/141100/mozilla-foundation-lays-off-30-of-its-employees-ends-advocacy-for-open-web-privacy-and-more/)
 * [Shopping cart theory](https://en.wikipedia.org/wiki/Shopping_cart_theory)
 * [Burned out: Rockchip's best Linux distro goes AWOL](https://www.youtube.com/watch?v=4aaF2HgTVe8)
   * https://github.com/Joshua-Riek/ubuntu-rockchip/discussions/1104
