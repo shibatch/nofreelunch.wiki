@@ -1,4 +1,5 @@
 Below is a list of URLs of (possibly) related pages.
+* [$4.15B invested in open-source generates $8.8T of value for companies](https://x.com/ClementDelangue/status/1901751361320206554)
 * [The Reality of Long-Term Software Maintenance](https://developers.slashdot.org/story/25/02/27/0931201/the-reality-of-long-term-software-maintenance)
 * [ Mozilla Foundation lays off 30% of its employees, ends advocacy for open web, privacy, and more](https://www.osnews.com/story/141100/mozilla-foundation-lays-off-30-of-its-employees-ends-advocacy-for-open-web-privacy-and-more/)
 * [Shopping cart theory](https://en.wikipedia.org/wiki/Shopping_cart_theory)
